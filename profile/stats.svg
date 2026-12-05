@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Dominic Davis-Foster&#39;s GitHub Stats, Rank: A+</title>
-        <desc id="descId">Total Stars Earned: 169, Total Commits  (last year) : 2533, Total PRs: 233, Total Issues: 194, Contributed to (last year): 104</desc>
+        <desc id="descId">Total Stars Earned: 169, Total Commits  (last year) : 2534, Total PRs: 233, Total Issues: 194, Contributed to (last year): 104</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 25.23681095768371;
+        stroke-dashoffset: 25.236707601557193;
       }
     }
   
